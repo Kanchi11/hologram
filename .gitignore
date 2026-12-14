@@ -1,0 +1,7 @@
+# Private files - never upload
+secrets.h
+photos.h
+
+# Backups / OS clutter
+*.bak
+.DS_Store
